@@ -1,10 +1,10 @@
-import type {Todolist} from './app/App'
-import {CreateItemForm} from './CreateItemForm'
+import type {Todolist} from '../../../../../app/App.tsx'
+import {CreateItemForm} from '../../../../../common/components/CreateItemForm/CreateItemForm.tsx'
 import {createTaskAC} from "@/model/tasks-reducer.ts";
 import {useAppDispatch} from "@/common/hooks/useAppDispatch.ts";
-import {TodolistTitle} from "@/TodolistTitle.tsx";
-import {Tasks} from './Tasks'
-import {FilterButtons} from "@/FilterButtons.tsx";
+import {TodolistTitle} from "@/features/todolists/ui/Todolists/TodolistItem/TodolistTitle/TodolistTitle.tsx";
+import {Tasks} from './Tasks/Tasks.tsx'
+import {FilterButtons} from "@/features/todolists/ui/Todolists/TodolistItem/FilterButtons/FilterButtons.tsx";
 
 type Props = {
     todolist: Todolist

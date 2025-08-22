@@ -1,8 +1,8 @@
 import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid2";
-import {CreateItemForm} from "@/CreateItemForm.tsx";
+import {CreateItemForm} from "@/common/components/CreateItemForm/CreateItemForm.tsx";
 import {createTodolistAC} from "@/model/todolists-reducer.ts";
-import {Todolists} from "@/Todolists.tsx";
+import {Todolists} from "@/features/todolists/ui/Todolists/Todolists.tsx";
 import {useAppDispatch} from "@/common/hooks/useAppDispatch.ts";
 
 export const Main = () => {
